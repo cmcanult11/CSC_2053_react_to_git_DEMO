@@ -1,3 +1,4 @@
 Name: Mikaela Oliver
 Testing that I have access to Git repository 
 Name: Eva Curanaj
+Email: ecuranaj@villanova.edu
